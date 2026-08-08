@@ -11,7 +11,7 @@
 ## 👨‍💻 About Me
 
 - 📱 Android Application Developer
-- 💻 4+ Months of Android Development Experience
+- 💻 1+ Years of Android Development Experience
 - 🌱 Currently learning Spring Boot Backend
 - 🔥 Passionate about building POS & Billing Applications
 - 🖨 Thermal Printer & Bluetooth Printer Integration
