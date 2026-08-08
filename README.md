@@ -97,7 +97,7 @@
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin/in/manish-kumar-patel-b7133a23a
+- 💼 LinkedIn: https://www.linkedin.com/in/manish-kumar-patel-b7133a23a
 - 📧 Email: manish10092003@gmail.com
 
 ---
